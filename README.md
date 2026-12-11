@@ -1,23 +1,24 @@
 # Ivory & Lace — static website
 
-This is a standalone HTML/CSS/JavaScript website prepared for GitHub and Vercel.
+A standalone HTML/CSS/JavaScript website for GitHub and Vercel.
 
 ## Files
-- `index.html` — homepage
+- `index.html` — homepage with the original-style hero and Made for Queens image carousel
 - `collections.html` — bridal collection gallery
 - `bespoke.html` — atelier / bespoke experience page
-- `contact.html` — enquiry form page
+- `contact.html` — simplified, centred enquiry form
 - `css/style.css` — responsive styling
-- `js/script.js` — mobile navigation, year and form preview behaviour
+- `js/script.js` — mobile navigation, carousel, scroll reveal and form preview behaviour
+- `images/hero-original-reference.webp` — cropped from the approved mobile screenshot to preserve the original hero composition
 
 ## Preview locally
-Open `index.html` in a browser. For a local development server, use VS Code Live Server or run `python -m http.server 8000` from this folder and visit `http://localhost:8000`.
+Open `index.html` in a browser. For a local development server, run `python -m http.server 8000` from this folder and visit `http://localhost:8000`.
 
 ## Deploy to Vercel
-Import the `ivory-lace` GitHub repository in Vercel. Framework preset: **Other**. Build command: leave blank. Output directory: `.` (or leave default if Vercel detects static files). No environment variables are required for this first deployment.
+Import the `ivory-lace` GitHub repository in Vercel. Framework preset: **Other**. Build command: leave blank. Output directory: `.`. No environment variables are required.
 
-## Important before launch
-- The bridal photographs currently load from the image URLs supplied in the project conversation. For best long-term reliability, download the approved original image files and store them in this repository (for example under `images/`), then update the image paths.
-- The contact form is currently a front-end preview only. It validates the fields but does not send email yet. Connect it to a form service or a backend endpoint before publishing it as a live enquiry channel.
-- The testimonial copy is starter placeholder wording, not verified customer testimonials. Replace it with approved real bride testimonials and images before public launch.
-- Confirm business contact details, social links, privacy notice and any legal details before launch.
+## Notes before public launch
+- The approved hero screenshot was used as a temporary visual asset because the original standalone photograph was not included in the supplied ZIP. The headline and CTA are part of that screenshot image; the CTA has a transparent clickable link over it. For a fully editable, higher-resolution hero, replace `images/hero-original-reference.webp` with the original standalone bridal photograph and put the headline/button back in HTML.
+- Other bridal photographs continue to load from the WordPress media URLs already present in the supplied project.
+- The contact form is currently a front-end preview only. It validates fields but does not send email. Connect it to a form service or backend endpoint before publishing it as a live enquiry channel.
+- Testimonial copy is starter wording and should be replaced with approved real bride testimonials before public launch.
